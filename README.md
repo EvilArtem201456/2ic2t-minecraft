@@ -40,7 +40,7 @@
 
 ## 🔗 Ссылки и сообщество
 
-* 🌐 **Сайт проекта:** [2ic2t-minecraft.duckdns.org:553](2ic2t-minecraft.duckdns.org:553)
+* 🌐 **Сайт проекта:** [2ic2t-minecraft.duckdns.org:553](2ic2t-minecraft.duckdns.org)
 * 💬 **Страница сообщества (Discord Me):** [discord.me/2ic2t-minecraft](https://discord.me/2ic2t-minecraft)
 
 ---
